@@ -1,0 +1,190 @@
+{
+  "sts": {
+    "STS-B (EN)": {
+      "Titan Embedding v2": {
+        "spearman_correlation": 0.8937,
+        "spearman_pvalue": 1.8567057897396575e-175,
+        "pearson_correlation": 0.8831,
+        "pearson_pvalue": 9.257807089300664e-166,
+        "num_pairs": 500,
+        "latency_ms": 141506.26552617177,
+        "dimension": 1024
+      },
+      "Cohere Embed v4": {
+        "spearman_correlation": 0.9111,
+        "spearman_pvalue": 7.925004811456202e-194,
+        "pearson_correlation": 0.9044,
+        "pearson_pvalue": 2.3271407546349916e-186,
+        "num_pairs": 500,
+        "latency_ms": 9804.170568007976,
+        "dimension": 1536
+      }
+    },
+    "AWS Docs (EN)": {
+      "Titan Embedding v2": {
+        "spearman_correlation": 0.4115,
+        "spearman_pvalue": 0.04096027820281264,
+        "pearson_correlation": 0.874,
+        "pearson_pvalue": 1.154265196062526e-08,
+        "num_pairs": 25,
+        "latency_ms": 6761.5408124402165,
+        "dimension": 1024
+      },
+      "Cohere Embed v4": {
+        "spearman_correlation": 0.4851,
+        "spearman_pvalue": 0.013985373760239757,
+        "pearson_correlation": 0.7102,
+        "pearson_pvalue": 6.977202474592176e-05,
+        "num_pairs": 25,
+        "latency_ms": 679.1954166255891,
+        "dimension": 1536
+      }
+    },
+    "AWS Docs (KR)": {
+      "Titan Embedding v2": {
+        "spearman_correlation": 0.4734,
+        "spearman_pvalue": 0.01684066736315247,
+        "pearson_correlation": 0.8076,
+        "pearson_pvalue": 1.0601166941091442e-06,
+        "num_pairs": 25,
+        "latency_ms": 6763.869252055883,
+        "dimension": 1024
+      },
+      "Cohere Embed v4": {
+        "spearman_correlation": 0.4788,
+        "spearman_pvalue": 0.015453991945361586,
+        "pearson_correlation": 0.7787,
+        "pearson_pvalue": 4.542964685878717e-06,
+        "num_pairs": 25,
+        "latency_ms": 749.5149411261082,
+        "dimension": 1536
+      }
+    }
+  },
+  "retrieval": {
+    "AWS Docs (EN)": {
+      "Titan Embedding v2": {
+        "ndcg@10": 0.9742,
+        "mrr@10": 1.0,
+        "recall@10": 0.9667,
+        "num_queries": 15,
+        "num_docs": 24,
+        "latency_ms": 4869.490946177393,
+        "dimension": 1024
+      },
+      "Cohere Embed v4": {
+        "ndcg@10": 0.9865,
+        "mrr@10": 1.0,
+        "recall@10": 1.0,
+        "num_queries": 15,
+        "num_docs": 24,
+        "latency_ms": 643.684595823288,
+        "dimension": 1536
+      }
+    },
+    "AWS Docs (KR)": {
+      "Titan Embedding v2": {
+        "ndcg@10": 0.9689,
+        "mrr@10": 1.0,
+        "recall@10": 0.9667,
+        "num_queries": 15,
+        "num_docs": 24,
+        "latency_ms": 5010.322049725801,
+        "dimension": 1024
+      },
+      "Cohere Embed v4": {
+        "ndcg@10": 0.9494,
+        "mrr@10": 1.0,
+        "recall@10": 0.9667,
+        "num_queries": 15,
+        "num_docs": 24,
+        "latency_ms": 647.8660209104419,
+        "dimension": 1536
+      }
+    }
+  },
+  "dimension_ablation": {
+    "Titan Embedding v2": {
+      "256": {
+        "sts_spearman": 0.4213,
+        "retrieval_ndcg": 0.9578
+      },
+      "512": {
+        "sts_spearman": 0.4193,
+        "retrieval_ndcg": 0.9689
+      },
+      "1024": {
+        "sts_spearman": 0.4115,
+        "retrieval_ndcg": 0.9742
+      }
+    },
+    "Cohere Embed v4": {
+      "256": {
+        "sts_spearman": 0.4629,
+        "retrieval_ndcg": 0.9811
+      },
+      "512": {
+        "sts_spearman": 0.4112,
+        "retrieval_ndcg": 0.9865
+      },
+      "1024": {
+        "sts_spearman": 0.4489,
+        "retrieval_ndcg": 0.9811
+      },
+      "1536": {
+        "sts_spearman": 0.4851,
+        "retrieval_ndcg": 0.9865
+      }
+    }
+  },
+  "input_type_ablation": {
+    "With Hints\n(query/document)": {
+      "ndcg@10": 0.9865,
+      "mrr@10": 1.0,
+      "recall@10": 1.0,
+      "num_queries": 15,
+      "num_docs": 24
+    },
+    "No Hints\n(both as document)": {
+      "ndcg@10": 0.9865,
+      "mrr@10": 1.0,
+      "recall@10": 1.0,
+      "num_queries": 15,
+      "num_docs": 24
+    },
+    "Reversed Hints\n(wrong types)": {
+      "ndcg@10": 0.9865,
+      "mrr@10": 1.0,
+      "recall@10": 1.0,
+      "num_queries": 15,
+      "num_docs": 24
+    }
+  },
+  "latency": {
+    "Titan Embedding v2": {
+      "avg_latency_ms": 140.0,
+      "total_texts": 1178,
+      "total_ms": 164911.5,
+      "texts_per_sec": 7.1
+    },
+    "Cohere Embed v4": {
+      "avg_latency_ms": 10.6,
+      "total_texts": 1178,
+      "total_ms": 12524.4,
+      "texts_per_sec": 94.1
+    }
+  },
+  "metadata": {
+    "date": "2026-03-14 11:02:22",
+    "models": {
+      "titan_v2": {
+        "model_id": "amazon.titan-embed-text-v2:0",
+        "default_dim": 1024
+      },
+      "cohere_v4": {
+        "model_id": "us.cohere.embed-v4:0",
+        "default_dim": 1536
+      }
+    }
+  }
+}

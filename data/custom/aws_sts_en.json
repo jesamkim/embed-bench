@@ -1,0 +1,127 @@
+[
+  {
+    "sentence1": "Amazon S3 is an object storage service that offers industry-leading scalability.",
+    "sentence2": "S3 provides highly scalable object storage for any type of data.",
+    "score": 4.8
+  },
+  {
+    "sentence1": "AWS Lambda lets you run code without provisioning servers.",
+    "sentence2": "Lambda is a serverless compute service that runs your code in response to events.",
+    "score": 4.5
+  },
+  {
+    "sentence1": "Amazon RDS makes it easy to set up relational databases in the cloud.",
+    "sentence2": "RDS is a managed relational database service supporting multiple engines.",
+    "score": 4.6
+  },
+  {
+    "sentence1": "Amazon Bedrock is a fully managed service for foundation models.",
+    "sentence2": "Bedrock provides access to high-performing foundation models from leading AI companies.",
+    "score": 4.7
+  },
+  {
+    "sentence1": "Amazon SageMaker helps you build, train, and deploy ML models.",
+    "sentence2": "SageMaker is a fully managed machine learning platform for the entire ML lifecycle.",
+    "score": 4.5
+  },
+  {
+    "sentence1": "AWS CloudFormation lets you model your entire infrastructure as code.",
+    "sentence2": "CloudFormation provides a common language for describing AWS resources in templates.",
+    "score": 4.3
+  },
+  {
+    "sentence1": "Amazon DynamoDB is a fast, flexible NoSQL database service.",
+    "sentence2": "DynamoDB delivers single-digit millisecond performance at any scale.",
+    "score": 4.2
+  },
+  {
+    "sentence1": "Amazon ECS is a fully managed container orchestration service.",
+    "sentence2": "ECS makes it easy to run, stop, and manage Docker containers on a cluster.",
+    "score": 4.4
+  },
+  {
+    "sentence1": "AWS IAM enables you to manage access to AWS services securely.",
+    "sentence2": "IAM lets you control who can access your AWS resources and what actions they can perform.",
+    "score": 4.6
+  },
+  {
+    "sentence1": "Amazon CloudFront is a fast content delivery network service.",
+    "sentence2": "CloudFront delivers data with low latency and high transfer speeds globally.",
+    "score": 4.5
+  },
+  {
+    "sentence1": "Amazon S3 stores objects in buckets.",
+    "sentence2": "AWS Lambda functions are triggered by events.",
+    "score": 0.8
+  },
+  {
+    "sentence1": "Amazon Bedrock supports Claude, Titan, and other models.",
+    "sentence2": "Amazon EC2 provides resizable compute capacity in the cloud.",
+    "score": 1.2
+  },
+  {
+    "sentence1": "AWS Step Functions coordinates distributed applications.",
+    "sentence2": "Step Functions lets you build visual workflows for distributed systems.",
+    "score": 4.3
+  },
+  {
+    "sentence1": "Amazon OpenSearch Service makes it easy to deploy and operate OpenSearch clusters.",
+    "sentence2": "OpenSearch Service provides managed search and analytics capabilities.",
+    "score": 4.4
+  },
+  {
+    "sentence1": "Amazon VPC lets you provision a logically isolated section of the AWS Cloud.",
+    "sentence2": "VPC gives you complete control over your virtual networking environment.",
+    "score": 4.3
+  },
+  {
+    "sentence1": "Amazon Kinesis makes it easy to collect and process real-time streaming data.",
+    "sentence2": "Kinesis enables real-time processing of streaming data at massive scale.",
+    "score": 4.5
+  },
+  {
+    "sentence1": "AWS Glue is a serverless data integration service.",
+    "sentence2": "Glue makes it easy to discover, prepare, and combine data for analytics.",
+    "score": 4.2
+  },
+  {
+    "sentence1": "Amazon S3 supports lifecycle policies for data management.",
+    "sentence2": "DynamoDB uses partition keys for data distribution.",
+    "score": 0.5
+  },
+  {
+    "sentence1": "Amazon Bedrock Knowledge Bases enables RAG applications.",
+    "sentence2": "Knowledge Bases automatically retrieves relevant information and augments prompts.",
+    "score": 4.6
+  },
+  {
+    "sentence1": "AWS CDK lets you define cloud infrastructure using familiar programming languages.",
+    "sentence2": "CDK synthesizes CloudFormation templates from TypeScript, Python, or Java code.",
+    "score": 4.4
+  },
+  {
+    "sentence1": "Amazon EventBridge is a serverless event bus service.",
+    "sentence2": "EventBridge connects applications using events from various sources.",
+    "score": 4.3
+  },
+  {
+    "sentence1": "Amazon EKS is a managed Kubernetes service.",
+    "sentence2": "EKS runs Kubernetes control plane across multiple Availability Zones.",
+    "score": 4.4
+  },
+  {
+    "sentence1": "AWS Fargate is a serverless compute engine for containers.",
+    "sentence2": "Fargate removes the need to provision and manage servers for containers.",
+    "score": 4.5
+  },
+  {
+    "sentence1": "Amazon CloudWatch monitors your AWS resources and applications.",
+    "sentence2": "CloudWatch collects monitoring data in the form of logs, metrics, and events.",
+    "score": 4.3
+  },
+  {
+    "sentence1": "Amazon SQS is a fully managed message queuing service.",
+    "sentence2": "SQS enables you to decouple and scale microservices and serverless applications.",
+    "score": 4.2
+  }
+]

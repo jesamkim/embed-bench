@@ -1,0 +1,73 @@
+region: us-east-1
+
+models:
+  titan_v2:
+    model_id: amazon.titan-embed-text-v2:0
+    display_name: "Titan Embedding v2"
+    max_tokens: 8192
+    dimensions: [256, 512, 1024]
+    default_dimension: 1024
+    normalize: true
+
+  cohere_v4:
+    model_id: us.cohere.embed-v4:0
+    display_name: "Cohere Embed v4"
+    max_tokens: 2048
+    dimensions: [256, 512, 1024, 1536]
+    default_dimension: 1536
+    input_types:
+      document: search_document
+      query: search_query
+    embedding_types: [float, int8, binary]
+
+datasets:
+  sts:
+    stsb:
+      name: "STS Benchmark (EN)"
+      source: huggingface
+      path: mteb/stsbenchmark-sts
+      split: test
+      max_samples: 1000
+    korsts:
+      name: "KorSTS (KR)"
+      source: huggingface
+      path: jhgan/ko-stsb
+      split: test
+      max_samples: 1000
+    aws_sts_en:
+      name: "AWS Tech Docs STS (EN)"
+      source: custom
+      path: data/custom/aws_sts_en.json
+    aws_sts_kr:
+      name: "AWS Tech Docs STS (KR)"
+      source: custom
+      path: data/custom/aws_sts_kr.json
+
+  retrieval:
+    nq_subset:
+      name: "Natural Questions Subset (EN)"
+      source: custom
+      path: data/custom/nq_subset.json
+      max_samples: 200
+    korquad_subset:
+      name: "KorQuAD Subset (KR)"
+      source: custom
+      path: data/custom/korquad_subset.json
+      max_samples: 200
+    aws_retrieval_en:
+      name: "AWS Tech Docs Retrieval (EN)"
+      source: custom
+      path: data/custom/aws_retrieval_en.json
+    aws_retrieval_kr:
+      name: "AWS Tech Docs Retrieval (KR)"
+      source: custom
+      path: data/custom/aws_retrieval_kr.json
+
+evaluation:
+  sts_metric: spearman
+  retrieval_metrics: [ndcg@10, mrr@10, recall@10]
+  batch_size: 32
+
+cache:
+  enabled: true
+  dir: results/cache

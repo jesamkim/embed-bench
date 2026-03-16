@@ -1,0 +1,101 @@
+{
+  "queries": [
+    "How do I create an S3 bucket with versioning enabled?",
+    "What is the maximum size of a Lambda function deployment package?",
+    "How to set up a VPC with public and private subnets?",
+    "What embedding models are available on Amazon Bedrock?",
+    "How to implement RAG with Bedrock Knowledge Bases?",
+    "What is the difference between SageMaker and Bedrock?",
+    "How to configure auto scaling for DynamoDB tables?",
+    "What are the best practices for securing an AWS account?",
+    "How to set up a CI/CD pipeline with CodePipeline?",
+    "What is the pricing model for Amazon Bedrock?",
+    "How to monitor Lambda function performance?",
+    "What container orchestration options does AWS offer?",
+    "How to implement event-driven architecture on AWS?",
+    "What are the data transfer costs between AWS regions?",
+    "How to optimize costs for S3 storage?"
+  ],
+  "documents": [
+    "Amazon S3 buckets can be created with versioning enabled through the console or CLI. Versioning keeps multiple variants of an object in the same bucket, protecting against accidental deletion.",
+    "S3 supports lifecycle policies that automatically transition objects between storage classes or expire them after a specified period.",
+    "AWS Lambda deployment package size limits are 50 MB for direct upload (zipped) and 250 MB unzipped. For larger packages, use container images up to 10 GB.",
+    "Lambda functions can be triggered by various event sources including API Gateway, S3, DynamoDB Streams, SQS, and EventBridge.",
+    "A VPC can be configured with public and private subnets using a NAT gateway. Public subnets have a route to an internet gateway, while private subnets route through NAT.",
+    "VPC security groups act as virtual firewalls controlling inbound and outbound traffic at the instance level.",
+    "Amazon Bedrock offers embedding models including Amazon Titan Embedding v2, Cohere Embed v4, and others for text and multimodal embeddings.",
+    "Bedrock Knowledge Bases automatically chunks documents, generates embeddings, and stores them in a vector database like OpenSearch Serverless for RAG.",
+    "RAG with Bedrock Knowledge Bases involves creating a data source, syncing documents, and querying with the RetrieveAndGenerate API.",
+    "Amazon SageMaker is for custom ML model training and deployment, while Bedrock provides API access to pre-trained foundation models without managing infrastructure.",
+    "DynamoDB auto scaling adjusts read and write capacity based on traffic patterns. You can set target utilization and min/max capacity units.",
+    "DynamoDB on-demand capacity mode automatically accommodates workloads as they ramp up or down.",
+    "AWS account security best practices include enabling MFA, using IAM roles instead of root credentials, and enabling CloudTrail for audit logging.",
+    "AWS Organizations with Service Control Policies (SCPs) provide centralized security governance across multiple accounts.",
+    "AWS CodePipeline automates the build, test, and deploy phases. It integrates with CodeBuild, CodeDeploy, and third-party tools like GitHub.",
+    "Amazon Bedrock pricing is based on input/output tokens for text models and per-image for image models. On-demand and provisioned throughput options are available.",
+    "CloudWatch provides Lambda metrics including invocation count, duration, errors, throttles, and concurrent executions. X-Ray provides distributed tracing.",
+    "Lambda Insights is a monitoring solution that collects system-level metrics like CPU, memory, and network for Lambda functions.",
+    "AWS offers ECS, EKS, and Fargate for container orchestration. ECS is AWS-native, EKS runs Kubernetes, and Fargate provides serverless containers.",
+    "EventBridge enables event-driven architectures by routing events from AWS services, SaaS apps, and custom applications to targets.",
+    "Step Functions orchestrates microservices into serverless workflows with visual state machines.",
+    "Data transfer between AWS regions is charged per GB. Transfer within the same region between AZs is also charged but at a lower rate.",
+    "S3 cost optimization strategies include using Intelligent-Tiering, lifecycle policies, and S3 Storage Lens for usage analysis.",
+    "S3 Glacier and Glacier Deep Archive offer the lowest cost for long-term archival storage with retrieval times from minutes to hours."
+  ],
+  "relevance_map": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      9
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      14
+    ],
+    [
+      15
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      18
+    ],
+    [
+      19,
+      20
+    ],
+    [
+      21
+    ],
+    [
+      22,
+      23
+    ]
+  ]
+}
